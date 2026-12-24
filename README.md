@@ -1,16 +1,12 @@
-# Elvora — Android Releases
+# Elvora Releases
 
-Public download page for official Elvora Android APKs.
+Public Android APK release distribution for **Elvora House Management**.
 
-## Latest Release — Public Beta 1.0.4 (`versionCode 10004`)
+## Latest Release
 
-- **Direct APK download:** [elvora-1.0.4.apk](https://github.com/nikhilesh2003/elvora-releases/releases/download/v1.0.4/elvora-1.0.4.apk)
-- **All releases:** [Releases](https://github.com/nikhilesh2003/elvora-releases/releases/latest)
-- **Package:** `app.elvora.housemanagement`
-- **Size:** 147.01 MB (`154147848` bytes)
-- **SHA-256:** `df642037f498e055f5e6dd0f63f49d907ca373332f0d35519c5ba9d4aa1c9092`
+- **Version:** Public Beta 1.0.5 (ersionCode 10005)
+- **Direct download:** [elvora-1.0.5.apk](https://github.com/nikhilesh2003/elvora-releases/releases/download/v1.0.5/elvora-1.0.5.apk)
+- **SHA-256:** `d787fcdd114e684653b202b06c8c55d27e8589590b7dd64ae774acb8a777908f`
+- **Size:** 154,147,344 bytes (147.0 MB)
 
-### Install
-1. Download `elvora-1.0.4.apk` on your Android phone or tablet.
-2. Open the downloaded file to install or upgrade an existing Elvora installation in place.
-3. If prompted, allow your browser or file manager to install apps from that source.
+Install via **Settings → App updates** inside Elvora or download the APK above.
